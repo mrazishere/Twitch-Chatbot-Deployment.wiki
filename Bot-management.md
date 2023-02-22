@@ -3,11 +3,19 @@
 * To easily manage each bot instance, [PM2](https://pm2.keymetrics.io/) is chosen because it is super easy to use.
 * PM2 is a CLI tool
 
+### Deployment commands - ONLY on bot's channel Twitch Chat
+* Deploy(own channel): `!addme`
+* Un-Deploy(own channel): `!removeme`
+* Deploy(Other channels[Moderators & above]): `!addme channelname`
+* Un-Deploy(Other channels[Moderators & above]): `!removeme channelname`
+* `!removeme` will only power down the instance, manual delete is required.
+
 ### Basic PM2 Commands
 * Status: `pm2 status`
 * Start: `pm2 start id` or `pm2 start node.js`
 * Stop: `pm2 stop id` or `pm2 stop node.js`
 * Restart: `pm2 restart id` or `pm2 restart node.js`
+* Delete: `pm2 delete id`
 * View logs: `pm2 log`
 * Flush logs: `pm2 flush`
 * Use `all` to perform action on all instances, example: `pm2 restart all`

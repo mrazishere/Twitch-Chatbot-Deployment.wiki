@@ -14,11 +14,14 @@
 * The commands are stored centrally in `bot-commands` directory, therefore all channels will have access to them.
 * Only 2 steps to add new commands: create a command.js file in `bot-commands` directory and call it on `channels/new-template.js`
 * Every channel will have it's own node.js app in the `channels/` directory therefore existing channels can get access to new commands by editing its node.js file or redeploy them.
-* Simple custom commands are available too and can be configured by moderators and above:
+
+### Custom commands are available and can be configured by moderators and above:
 * Add command: `!addcommand commandName commandResponse`
 * Edit command: `!editcommand commandName commandResponse`
 * Delete command: `!delcommand commandName`
 * View command list: `!clist`
+* Use `$counter in commandResponse` for the number of times the command was used
+* Update counter: `!updatecounter commandName NewCount`
 
 ### How does Twitch bot function?
 * This is all possible with [tmi.js](https://github.com/tmijs/tmi.js) package.

@@ -15,8 +15,8 @@
 * Only 2 steps to add new commands: create a command.js file in `bot-commands` directory(use ping.js as template)
 
 ### Custom commands are available and can be configured by moderators and above:
-* Add command: `!acomm commandName commandResponse`
-* Edit command: `!ecomm commandName commandResponse`
+* Add command: `!acomm modOnly(n/y/v) commandName commandResponse`
+* Edit command: `!ecomm modOnly(n/y/v) commandName commandResponse`
 * Delete command: `!dcomm commandName`
 * View command list: `!lcomm`
 * Variables can be used in `commandResponse`:
@@ -29,11 +29,10 @@
 
 ### How does Twitch bot function?
 * This is all possible with [tmi.js](https://github.com/tmijs/tmi.js) package.
-* It makes use of Twitch IRC which listens to all messaged in chat.
-* So it's some logic programmed in the bot to set triggers and actions.
+* The bot listens to all messages in the twitch chat and perform actions the bot owner has programmed it to do.
 
 ### Is this safe?
 * The setup requires the bot to have it's own twitch account.
-* The bot itself does not require elevated permission, it can perform sufficiently just as a standard user.
-* With an exception of countdown command which might not show accurately due to message cooldown - fix: grant VIP or moderator role to bypass cooldown.
+* The bot itself does not require moderatorpermission, it can perform sufficiently just as a standard user.
+* With an exception of countdown command which might get disrupted due to twitch chat cooldown - fix: grant VIP or moderator role.
 * As such, I don't recommend granting moderator role to the bot as it's not required at all.
